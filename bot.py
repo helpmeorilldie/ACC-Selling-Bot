@@ -43,18 +43,18 @@ except ImportError:
 log = logging.getLogger("shop")
 
 # ════════════════════════════ CONFIG ════════════════════════════
-BOT_TOKEN = os.getenv("BOT_TOKEN", "")
-OWNER_ID = int(os.getenv("OWNER_ID", "0"))
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9122511489:AAEBDlnpHM5nyd3hGUSB_xufKAM_WZ5GVNE")
+OWNER_ID = int(os.getenv("OWNER_ID", "6592441427"))
 ADMIN_IDS = {OWNER_ID} | {int(x) for x in os.getenv("ADMIN_IDS", "").split(",")
                           if x.strip().lstrip("-").isdigit()}
-CHANNEL_ID = int(os.getenv("CHANNEL_ID", "0"))          # private storage channel
+CHANNEL_ID = int(os.getenv("CHANNEL_ID", "-1005720792122"))          # private storage channel
 UPI_ID = os.getenv("UPI_ID", "ahmadammr@fam")
 UPI_NAME = os.getenv("UPI_NAME", "Aged FB Store")
 SUPPORT_USERNAME = os.getenv("SUPPORT_USERNAME", "").lstrip("@")
 
 STORE_NAME = "Aged FB Accounts"
 WARRANTY_DAYS = 3
-MIN_TOPUP, MAX_TOPUP = 50, 20000
+MIN_TOPUP, MAX_TOPUP = 10, 20000
 TOPUP_PRESETS = [100, 250, 500, 1000]
 MAX_PENDING_PAYMENTS = 3
 PAGE = 8
